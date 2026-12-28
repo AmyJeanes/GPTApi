@@ -1,1 +1,1 @@
-FROM mcr.microsoft.com/devcontainers/python:dev-3.15@sha256:d4fa0a974fc34eaef3a9f98dffe5a9d9b2c8263ecaef4512c7a2d92959f9ea87
+FROM mcr.microsoft.com/devcontainers/python:dev-3.15@sha256:8deb8154bf755efd98594ae44cd83c22a1377b7a06ab59fc13367a04c10cc56c
